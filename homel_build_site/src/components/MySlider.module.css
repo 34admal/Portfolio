@@ -1,23 +1,20 @@
 .sliderFrameContainer {
   position: relative;
   width: 100%;
-  /* Отступы сверху и снизу для выступающих краев оранжевой рамки */
-  padding: 30px 0;
+  padding: clamp(18px, 2.08vw, 30px) 0;
   box-sizing: border-box;
 }
 
 .sliderFrameContainer::before {
   content: "";
-  grid-column: 2 / 7;
-  grid-row: 1 / 4;
-  position: relative;
-  width: auto;
-  justify-self: stretch;
-  align-self: stretch;
-  margin-right: -120px;
-  border-top: 10px solid #ff7a00;
-  border-bottom: 10px solid #ff7a00;
-  border-left: 10px solid #ff7a00;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: clamp(20px, 3.47vw, 50px);
+  right: calc(-1 * clamp(32px, 8.33vw, 120px));
+  border-top: clamp(6px, 0.69vw, 10px) solid #ff7a00;
+  border-bottom: clamp(6px, 0.69vw, 10px) solid #ff7a00;
+  border-left: clamp(6px, 0.69vw, 10px) solid #ff7a00;
   border-right: none;
   box-sizing: border-box;
   pointer-events: none;
@@ -105,33 +102,48 @@
   background: #ff7a00;
 }
 
-@media (max-width: 1200px) {
-  .sliderFrameContainer {
-    padding: 24px 0;
-  }
-  .sliderFrameContainer::before {
-    left: 50px;
-    border-width: 8px;
-  }
-}
 
-@media (max-width: 1024px) {
+@media (max-width: 900px) {
   .sliderFrameContainer {
-    padding: 18px 0;
+    padding: 20px 0;
   }
+
   .sliderFrameContainer::before {
-    left: 35px;
+    left: 28px;
+    right: -240px;
     border-width: 6px;
+    border-right: none;
   }
 }
 
-@media (max-width: 768px) {
+
+@media (max-width: 540px) {
   .sliderFrameContainer {
-    padding: 15px;
+    padding: 12px 0;
   }
+
   .sliderFrameContainer::before {
-    left: 0;
-    width: 100%;
-    border-right: 6px solid #ff7a00;
+    left: 16px;
+    right: -16px;
+    border-width: 4px;
+    border-right: none;
+  }
+
+  .arrowPrevWrapper {
+    left: 10px;
+  }
+
+  .arrowNextWrapper {
+    right: 10px;
+  }
+
+  .dotsContainer {
+    bottom: 12px;
+  }
+
+  .dotWrapper {
+    width: 9px;
+    height: 9px;
+    margin: 0 4px;
   }
 }
