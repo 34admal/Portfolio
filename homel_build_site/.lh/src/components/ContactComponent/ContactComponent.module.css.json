@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 125,
+            "activePatchIndex": 127,
             "patches": [
                 {
                     "date": 1784301660932,
@@ -508,6 +508,14 @@
                 {
                     "date": 1795799906792,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -56,9 +56,9 @@\n   box-sizing: border-box;\r\n   position: relative;\r\n }\r\n \r\n-/* Резиновый десктоп (1280px -> 901px): 6 колонок рабочим + 6 колонок форме без наезда и обрезания */\r\n+\r\n @media (max-width: 1280px) and (min-width: 901px) {\r\n   .contentBlock {\r\n     min-height: 580px;\r\n     align-items: end;\r\n"
+                },
+                {
+                    "date": 1796051272488,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -131,4 +131,6 @@\n     padding-bottom: 36px;\r\n     grid-template-columns: minmax(0, 1fr);\r\n   }\r\n }\r\n+\r\n+\r\n"
+                },
+                {
+                    "date": 1796051538988,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -132,5 +132,20 @@\n     grid-template-columns: minmax(0, 1fr);\r\n   }\r\n }\r\n \r\n+@media (max-width: 420px) {\r\n+  .formColumn {\r\n+    width: 100%;\r\n+    max-width: 100%;\r\n+    overflow: hidden;\r\n+    display: flex;\r\n+    justify-content: center;\r\n+  }\r\n \r\n+  .formColumn > * {\r\n+    flex-shrink: 0;\r\n+    transform: scale(0.74);\r\n+    transform-origin: top center;\r\n+    margin-bottom: -115px;\r\n+  }\r\n+}\r\n"
                 }
             ],
             "date": 1784301660932,
