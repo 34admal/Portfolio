@@ -86,22 +86,23 @@
     justify-content: space-between;
     align-items: center;
     gap: 16px;
-    padding: 0 76px 0 20px;
-    height: 70px;
+    padding: 10px 76px 10px 20px;
+    min-height: 70px;
   }
 
-  .header__logo {
+ .header__logo {
     grid-column: auto;
     height: auto;
-    max-width: 170px;
+    max-width: 140px;
     width: auto;
   }
 
-  .contactsBlock {
+.contactsBlock {
     grid-column: auto;
     margin-inline: auto;
     align-items: center;
     font-size: 15px;
+    margin-top: -7px;;
   }
 
   .callback {
@@ -112,7 +113,7 @@
   .burgerBtn {
     display: block;
     position: fixed;
-    top: 13px;
+    top: 17px;
     right: 20px;
     width: 44px;
     height: 44px;
@@ -232,13 +233,13 @@
 
 
 @media (max-width: 540px) {
-  .headerContainer {
-    padding: 0 68px 0 16px;
-    height: 64px;
+ .headerContainer {
+    padding: 10px 68px 10px 16px;
+    min-height: 64px;
   }
 
   .header__logo {
-    max-width: 150px;
+    max-width: 125px;
   }
 
   .contactsBlock {
@@ -246,7 +247,7 @@
   }
 
   .burgerBtn {
-    top: 10px;
+    top: 16px;
     right: 16px;
   }
 

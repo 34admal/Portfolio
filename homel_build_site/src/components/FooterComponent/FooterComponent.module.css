@@ -128,18 +128,22 @@
   }
 }
 
-/* Планшет: 900px -> 541px */
+/* Планшет: 900px -> 541px — 2 колонки сверху в один ряд, копирайт снизу */
 @media (max-width: 900px) {
   .footer {
     min-height: auto;
     grid-template-columns: repeat(6, minmax(0, 1fr));
+    padding-inline: clamp(16px, 4vw, 48px);
     padding-block: 36px 24px;
-    row-gap: 32px;
+    row-gap: 28px;
+    align-items: start;
   }
 
   .columnLeft {
     grid-column: 1 / 4;
-    font-size: 15px;
+    grid-row: 1;
+    justify-self: start;
+    font-size: clamp(13px, 1.8vw, 15px);
   }
 
   .phoneRow {
@@ -148,14 +152,15 @@
 
   .phoneNumber,
   .emailText {
-    font-size: 15px;
-    margin-left: 16px;
+    font-size: clamp(13px, 1.8vw, 15px);
+    margin-left: clamp(8px, 1.6vw, 14px);
   }
 
   .columnRight {
     grid-column: 4 / 7;
+    grid-row: 1;
     justify-self: end;
-    font-size: 15px;
+    font-size: clamp(13px, 1.8vw, 15px);
   }
 
   .owner {
@@ -169,19 +174,20 @@
 
   .columnCenter {
     grid-column: 1 / -1;
-    justify-content: center;
+    grid-row: 2;
+    justify-self: center;
     margin-bottom: 0;
-    font-size: 17px;
+    font-size: 16px;
   }
 }
 
-/* Мобилка: 540px и ниже (до 320px) */
+/* Мобилка: 540px и ниже (до 320px) — 1 столбик по центру */
 @media (max-width: 540px) {
   .footer {
     grid-template-columns: minmax(0, 1fr);
     padding-inline: 16px;
     padding-block: 32px 24px;
-    row-gap: 24px;
+    row-gap: 22px;
     justify-items: center;
     text-align: center;
   }
@@ -190,6 +196,7 @@
   .columnRight,
   .columnCenter {
     grid-column: 1 / -1;
+    grid-row: auto;
     justify-self: center;
     align-items: center;
   }
@@ -206,14 +213,20 @@
     font-size: 14px;
   }
 
+  .owner,
   .unp,
   .address {
-    margin-top: 12px;
     font-size: 14px;
   }
 
+  .unp,
+  .address {
+    margin-top: 12px;
+  }
+
   .columnCenter {
-    margin-top: 8px;
+    margin-top: 6px;
     font-size: 15px;
   }
 }
+
