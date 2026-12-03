@@ -1,10 +1,7 @@
 //App.js
-import logo from "./logo.svg";
-// import React from 'react';
-import React, { useState, useEffect } from "react";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 
-import Layout from "./components/Layout";
+import React from "react";
+
 import Header from "./components/Header";
 import HeroSection from "./components/HeroSection";
 import HowWeWorkSection from "./components/HowWeWorkSection";
@@ -22,20 +19,19 @@ import "./App.css";
 function App() {
   return (
     <>
-     
-        <Header />
-        <HeroSection />
-        <HowWeWorkSection />
-        <OurServices />
-        <PromoBlock />
-        <Feedback />
-        <AboutUs />
-        <Gallery />
-        <PriceComponent />
-        <ContactComponent />
-        <FooterComponent />
-      
+      <Header />
+      <HeroSection />
+      <HowWeWorkSection />
+      <OurServices />
+      <PromoBlock />
+      <Feedback />
+      <AboutUs />
+      <Gallery />
+      <PriceComponent />
+      <ContactComponent />
+      <FooterComponent />
     </>
   );
 }
+
 export default App;
