@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/App.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1796659024446,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1796659067803,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,14 @@\n-cd ..\\cyberteka\n+import { Routes, Route } from 'react-router-dom';\n \n+function App() {\n+  return (\n+    <Routes>\n+      <Route path=\"/\" element={<div>Главная — Выбор клуба</div>} />\n+      <Route path=\"/profsoyuznaya\" element={<div>Клуб на Профсоюзной</div>} />\n+      <Route path=\"/baumanskaya\" element={<div>Клуб на Бауманской</div>} />\n+      <Route path=\"*\" element={<div>404 — Страница не найдена</div>} />\n+    </Routes>\n+  );\n+}\n+\n+export default App;\n"
+                }
+            ],
+            "date": 1796659024446,
+            "name": "Commit-0",
+            "content": "cd ..\\cyberteka\n\n"
+        }
+    ]
+}
