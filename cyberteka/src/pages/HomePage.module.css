@@ -1,0 +1,74 @@
+.page {
+  display: grid;
+  grid-template-columns: 1fr 520px;
+  grid-template-rows: 1fr 1fr;
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.leftSide {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 164px;
+}
+
+.descriptionWrapper {
+  position: relative;
+  max-width: 582px;
+}
+
+.sticker {
+  position: absolute;
+  left: 48px;
+  top: -23px;
+  width: 130px;
+  height: 174px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.descriptionText {
+  position: relative;
+  z-index: 1;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 23px;
+}
+
+.cardProf {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cardBaum {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.moreBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 218px;
+  height: 63px;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  color: #ffffff;
+}
