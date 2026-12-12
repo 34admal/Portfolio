@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/pages/HomePage/HomePage.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1797090885365,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1797090941836,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,10 +3,8 @@\n \r\n import logoImg from './images/logo.svg';\r\n import sphereBgImg from './images/sphere-bg.png';\r\n import stickerImg from './images/sticker.png';\r\n-import clubProfImg from './images/club-prof.webp';\r\n-import clubBaumImg from './images/club-baum.webp';\r\n \r\n export default function HomePage() {\r\n   return (\r\n     <main className={styles.page}>\r\n@@ -48,12 +46,9 @@\n           </button>\r\n         </div>\r\n       </section>\r\n \r\n-      <article\r\n-        className={styles.cardProf}\r\n-        style={{ backgroundImage: `url(${clubProfImg})` }}\r\n-      >\r\n+      <article className={styles.cardProf}>\r\n         <h2 className={styles.cardTitle}>\r\n           <span>КИБЕРТЕКА</span>\r\n           <span>НА ПРОФСОЮЗНОЙ</span>\r\n         </h2>\r\n@@ -62,12 +57,9 @@\n           Подробнее →\r\n         </Link>\r\n       </article>\r\n \r\n-      <article\r\n-        className={styles.cardBaum}\r\n-        style={{ backgroundImage: `url(${clubBaumImg})` }}\r\n-      >\r\n+      <article className={styles.cardBaum}>\r\n         <h2 className={styles.cardTitle}>\r\n           <span>КИБЕРТЕКА</span>\r\n           <span>НА БАУМАНСКОЙ</span>\r\n         </h2>\r\n"
+                }
+            ],
+            "date": 1797090885365,
+            "name": "Commit-0",
+            "content": "import { Link } from 'react-router-dom';\r\nimport styles from './HomePage.module.css';\r\n\r\nimport logoImg from './images/logo.svg';\r\nimport sphereBgImg from './images/sphere-bg.png';\r\nimport stickerImg from './images/sticker.png';\r\nimport clubProfImg from './images/club-prof.webp';\r\nimport clubBaumImg from './images/club-baum.webp';\r\n\r\nexport default function HomePage() {\r\n  return (\r\n    <main className={styles.page}>\r\n      <section className={styles.leftSide}>\r\n        <img\r\n          src={sphereBgImg}\r\n          alt=\"\"\r\n          className={styles.sphereBg}\r\n          aria-hidden=\"true\"\r\n        />\r\n\r\n        <div className={styles.content}>\r\n          <img\r\n            src={logoImg}\r\n            alt=\"КИБЕРТЕКА\"\r\n            className={styles.logo}\r\n          />\r\n\r\n          <p className={styles.subtitle}>\r\n            КОМПЬЮТЕРНЫЙ КЛУБ ДЛЯ ТЕБЯ И ТВОИХ ДРУЗЕЙ\r\n          </p>\r\n\r\n          <div className={styles.descriptionWrapper}>\r\n            <img\r\n              src={stickerImg}\r\n              alt=\"\"\r\n              className={styles.sticker}\r\n              aria-hidden=\"true\"\r\n            />\r\n            <p className={styles.descriptionText}>\r\n              Выбираешь клуб для того что бы провести вечер?\r\n              <br />\r\n              Ты как раз вовремя, потому что в июле мы обновили видеокарты до 30 серии!\r\n            </p>\r\n          </div>\r\n\r\n          <button type=\"button\" className={styles.bookBtn}>\r\n            Забронировать!\r\n          </button>\r\n        </div>\r\n      </section>\r\n\r\n      <article\r\n        className={styles.cardProf}\r\n        style={{ backgroundImage: `url(${clubProfImg})` }}\r\n      >\r\n        <h2 className={styles.cardTitle}>\r\n          <span>КИБЕРТЕКА</span>\r\n          <span>НА ПРОФСОЮЗНОЙ</span>\r\n        </h2>\r\n\r\n        <Link to=\"/profsoyuznaya\" className={styles.moreBtn}>\r\n          Подробнее →\r\n        </Link>\r\n      </article>\r\n\r\n      <article\r\n        className={styles.cardBaum}\r\n        style={{ backgroundImage: `url(${clubBaumImg})` }}\r\n      >\r\n        <h2 className={styles.cardTitle}>\r\n          <span>КИБЕРТЕКА</span>\r\n          <span>НА БАУМАНСКОЙ</span>\r\n        </h2>\r\n\r\n        <Link to=\"/baumanskaya\" className={styles.moreBtn}>\r\n          Подробнее →\r\n        </Link>\r\n      </article>\r\n    </main>\r\n  );\r\n}\r\n"
+        }
+    ]
+}
