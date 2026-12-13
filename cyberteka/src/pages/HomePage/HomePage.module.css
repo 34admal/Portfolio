@@ -13,9 +13,30 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: flex-start;
-  padding-left: 164px;
+  padding-top: clamp(60px, 19.74vw, 379px);
+  padding-left: clamp(24px, 8.54vw, 164px);
+  background-image: url('./images/sphere-bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  width: clamp(260px, 32.45vw, 623px);
+  height: auto;
+  margin-left: clamp(0px, 7.81vw, 150px);
+}
+
+.logo,
+.subtitle {
+  margin-left: clamp(0px, 7.81vw, 150px);
 }
 
 .descriptionWrapper {
