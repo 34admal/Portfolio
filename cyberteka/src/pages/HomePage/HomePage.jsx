@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import styles from './HomePage.module.css';
 
 import logoImg from './images/logo.svg';
-import sphereBgImg from './images/sphere-bg.png';
+import sphereBgImg from './images/Frame1.png';
 import stickerImg from './images/sticker.png';
 
 export default function HomePage() {
