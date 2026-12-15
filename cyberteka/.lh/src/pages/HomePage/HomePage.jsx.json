@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 2,
+            "activePatchIndex": 10,
             "patches": [
                 {
                     "date": 1797090885365,
@@ -16,6 +16,38 @@
                 {
                     "date": 1797265344991,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { Link } from 'react-router-dom';\r\n import styles from './HomePage.module.css';\r\n \r\n import logoImg from './images/logo.svg';\r\n-import sphereBgImg from './images/sphere-bg.png';\r\n+import sphereBgImg from './images/Frame1.png';\r\n import stickerImg from './images/sticker.png';\r\n \r\n export default function HomePage() {\r\n   return (\r\n"
+                },
+                {
+                    "date": 1797350337476,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import { Link } from 'react-router-dom';\r\n import styles from './HomePage.module.css';\r\n \r\n import logoImg from './images/logo.svg';\r\n-import sphereBgImg from './images/Frame1.png';\r\n+\r\n import stickerImg from './images/sticker.png';\r\n \r\n export default function HomePage() {\r\n   return (\r\n"
+                },
+                {
+                    "date": 1797350491879,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           aria-hidden=\"true\"\r\n         />\r\n \r\n         <div className={styles.content}>\r\n-          <img\r\n+          \r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n           />\r\n"
+                },
+                {
+                    "date": 1797350503400,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,13 +8,9 @@\n export default function HomePage() {\r\n   return (\r\n     <main className={styles.page}>\r\n       <section className={styles.leftSide}>\r\n-        <img\r\n-          src={sphereBgImg}\r\n-          alt=\"\"\r\n-          className={styles.sphereBg}\r\n-          aria-hidden=\"true\"\r\n+        \r\n         />\r\n \r\n         <div className={styles.content}>\r\n           \r\n"
+                },
+                {
+                    "date": 1797350512912,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           \r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n-          />\r\n+          \r\n \r\n           <p className={styles.subtitle}>\r\n             КОМПЬЮТЕРНЫЙ КЛУБ ДЛЯ ТЕБЯ И ТВОИХ ДРУЗЕЙ\r\n           </p>\r\n"
+                },
+                {
+                    "date": 1797350530027,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           \r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n-          \r\n+          />\r\n \r\n           <p className={styles.subtitle}>\r\n             КОМПЬЮТЕРНЫЙ КЛУБ ДЛЯ ТЕБЯ И ТВОИХ ДРУЗЕЙ\r\n           </p>\r\n"
+                },
+                {
+                    "date": 1797350540693,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,13 +8,17 @@\n export default function HomePage() {\r\n   return (\r\n     <main className={styles.page}>\r\n       <section className={styles.leftSide}>\r\n-        \r\n+        <img\r\n+          src={sphereBgImg}\r\n+          alt=\"\"\r\n+          className={styles.sphereBg}\r\n+          aria-hidden=\"true\"\r\n         />\r\n \r\n         <div className={styles.content}>\r\n-          \r\n+          <img\r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n           />\r\n"
+                },
+                {
+                    "date": 1797350582409,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           aria-hidden=\"true\"\r\n         />\r\n \r\n         <div className={styles.content}>\r\n-          <img\r\n+          \r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n           />\r\n"
+                },
+                {
+                    "date": 1797350778647,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,24 +1,16 @@\n import { Link } from 'react-router-dom';\r\n import styles from './HomePage.module.css';\r\n \r\n import logoImg from './images/logo.svg';\r\n-import sphereBgImg from './images/Frame1.png';\r\n import stickerImg from './images/sticker.png';\r\n \r\n export default function HomePage() {\r\n   return (\r\n     <main className={styles.page}>\r\n       <section className={styles.leftSide}>\r\n-        <img\r\n-          src={sphereBgImg}\r\n-          alt=\"\"\r\n-          className={styles.sphereBg}\r\n-          aria-hidden=\"true\"\r\n-        />\r\n-\r\n         <div className={styles.content}>\r\n-          \r\n+          <img\r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n           />\r\n"
                 }
             ],
             "date": 1797090885365,

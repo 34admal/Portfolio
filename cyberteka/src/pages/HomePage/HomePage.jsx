@@ -2,20 +2,12 @@ import { Link } from 'react-router-dom';
 import styles from './HomePage.module.css';
 
 import logoImg from './images/logo.svg';
-import sphereBgImg from './images/Frame1.png';
 import stickerImg from './images/sticker.png';
 
 export default function HomePage() {
   return (
     <main className={styles.page}>
       <section className={styles.leftSide}>
-        <img
-          src={sphereBgImg}
-          alt=""
-          className={styles.sphereBg}
-          aria-hidden="true"
-        />
-
         <div className={styles.content}>
           <img
             src={logoImg}
