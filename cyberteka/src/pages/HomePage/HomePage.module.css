@@ -53,18 +53,21 @@
 
 .descriptionWrapper {
   position: relative;
-  max-width: 582px;
+  width: clamp(280px, 30.31vw, 582px);
   margin-top: clamp(20px, 2.32vw, 44.5px);
 }
+
+
 
 .descriptionText {
   position: relative;
   z-index: 1;
   font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: clamp(16px, 1.2vw, 23px);
+  font-size: clamp(16px, 1.198vw, 23px);
   color: #ffffff;
 }
+
 
 
 .sticker {

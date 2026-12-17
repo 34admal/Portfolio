@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 13,
+            "activePatchIndex": 18,
             "patches": [
                 {
                     "date": 1797094190453,
@@ -60,6 +60,26 @@
                 {
                     "date": 1797438684750,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -68,18 +68,19 @@\n \r\n \r\n .sticker {\r\n   position: absolute;\r\n-  left: 48px;\r\n-  top: -23px;\r\n-  width: 130px;\r\n-  height: 174px;\r\n+  left: clamp(20px, 2.52vw, 48.3px);\r\n+  top: clamp(-23.1px, -1.2vw, -10px);\r\n+  width: clamp(80px, 6.77vw, 130px);\r\n+  height: auto;\r\n   z-index: 0;\r\n   pointer-events: none;\r\n }\r\n \r\n \r\n \r\n+\r\n .bookBtn {\r\n   display: inline-flex;\r\n   align-items: center;\r\n   justify-content: center;\r\n"
+                },
+                {
+                    "date": 1797440675465,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -52,12 +52,13 @@\n \r\n \r\n .descriptionWrapper {\r\n   position: relative;\r\n-  max-width: 582px;\r\n+  width: clamp(280px, 28vw, 540px);\r\n   margin-top: clamp(20px, 2.32vw, 44.5px);\r\n }\r\n \r\n+\r\n .descriptionText {\r\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n"
+                },
+                {
+                    "date": 1797522646183,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -52,13 +52,14 @@\n \r\n \r\n .descriptionWrapper {\r\n   position: relative;\r\n-  width: clamp(280px, 28vw, 540px);\r\n+  width: clamp(280px, 30.31vw, 582px);\r\n   margin-top: clamp(20px, 2.32vw, 44.5px);\r\n }\r\n \r\n \r\n+\r\n .descriptionText {\r\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n"
+                },
+                {
+                    "date": 1797525339633,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -63,9 +63,10 @@\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n   font-weight: 400;\r\n-  font-size: clamp(16px, 1.2vw, 23px);\r\n+  font-size: \r\n+  clamp(16px, 1.2vw, 23px);\r\n   color: #ffffff;\r\n }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1797525345664,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -63,10 +63,10 @@\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n   font-weight: 400;\r\n-  font-size: \r\n-  clamp(16px, 1.2vw, 23px);\r\n+  font-size: 23\r\n+  /* clamp(16px, 1.2vw, 23px); */\r\n   color: #ffffff;\r\n }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1797525375006,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -63,10 +63,10 @@\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n   font-weight: 400;\r\n-  font-size: 23px\r\n-  /* clamp(16px, 1.2vw, 23px); */\r\n+  font-size: \r\n+  clamp(16px, 1.2vw, 23px);\r\n   color: #ffffff;\r\n }\r\n \r\n \r\n"
                 }
             ],
             "date": 1797094190453,

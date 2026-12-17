@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 10,
+            "activePatchIndex": 11,
             "patches": [
                 {
                     "date": 1797090885365,
@@ -48,6 +48,10 @@
                 {
                     "date": 1797350778647,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,24 +1,16 @@\n import { Link } from 'react-router-dom';\r\n import styles from './HomePage.module.css';\r\n \r\n import logoImg from './images/logo.svg';\r\n-import sphereBgImg from './images/Frame1.png';\r\n import stickerImg from './images/sticker.png';\r\n \r\n export default function HomePage() {\r\n   return (\r\n     <main className={styles.page}>\r\n       <section className={styles.leftSide}>\r\n-        <img\r\n-          src={sphereBgImg}\r\n-          alt=\"\"\r\n-          className={styles.sphereBg}\r\n-          aria-hidden=\"true\"\r\n-        />\r\n-\r\n         <div className={styles.content}>\r\n-          \r\n+          <img\r\n             src={logoImg}\r\n             alt=\"КИБЕРТЕКА\"\r\n             className={styles.logo}\r\n           />\r\n"
+                },
+                {
+                    "date": 1797522805430,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,65 @@\n+import { Link } from 'react-router-dom';\r\n+import styles from './HomePage.module.css';\r\n+\r\n+import logoImg from './images/logo.svg';\r\n+import stickerImg from './images/sticker.png';\r\n+\r\n+export default function HomePage() {\r\n+  return (\r\n+    <main className={styles.page}>\r\n+      <section className={styles.leftSide}>\r\n+        <div className={styles.content}>\r\n+          <img\r\n+            src={logoImg}\r\n+            alt=\"КИБЕРТЕКА\"\r\n+            className={styles.logo}\r\n+          />\r\n+\r\n+          <p className={styles.subtitle}>\r\n+            КОМПЬЮТЕРНЫЙ КЛУБ ДЛЯ ТЕБЯ И ТВОИХ ДРУЗЕЙ\r\n+          </p>\r\n+\r\n+          <div className={styles.descriptionWrapper}>\r\n+            <img\r\n+              src={stickerImg}\r\n+              alt=\"\"\r\n+              className={styles.sticker}\r\n+              aria-hidden=\"true\"\r\n+            />\r\n+            <p className={styles.descriptionText}>\r\n+              Выбираешь клуб для того что бы провести вечер?\r\n+              \r\n+              Ты как раз вовремя, потому что в июле мы обновили видеокарты до 30 серии!\r\n+            </p>\r\n+          </div>\r\n+\r\n+          <button type=\"button\" className={styles.bookBtn}>\r\n+            Забронировать!\r\n+          </button>\r\n+        </div>\r\n+      </section>\r\n+\r\n+      <article className={styles.cardProf}>\r\n+        <h2 className={styles.cardTitle}>\r\n+          <span>КИБЕРТЕКА</span>\r\n+          <span>НА ПРОФСОЮЗНОЙ</span>\r\n+        </h2>\r\n+\r\n+        <Link to=\"/profsoyuznaya\" className={styles.moreBtn}>\r\n+          Подробнее →\r\n+        </Link>\r\n+      </article>\r\n+\r\n+      <article className={styles.cardBaum}>\r\n+        <h2 className={styles.cardTitle}>\r\n+          <span>КИБЕРТЕКА</span>\r\n+          <span>НА БАУМАНСКОЙ</span>\r\n+        </h2>\r\n+\r\n+        <Link to=\"/baumanskaya\" className={styles.moreBtn}>\r\n+          Подробнее →\r\n+        </Link>\r\n+      </article>\r\n+    </main>\r\n+  );\r\n+}\r\n"
                 }
             ],
             "date": 1797090885365,

@@ -1,19 +1,15 @@
-import { Link } from 'react-router-dom';
-import styles from './HomePage.module.css';
+import { Link } from "react-router-dom";
+import styles from "./HomePage.module.css";
 
-import logoImg from './images/logo.svg';
-import stickerImg from './images/sticker.png';
+import logoImg from "./images/logo.svg";
+import stickerImg from "./images/sticker.png";
 
 export default function HomePage() {
   return (
     <main className={styles.page}>
       <section className={styles.leftSide}>
         <div className={styles.content}>
-          <img
-            src={logoImg}
-            alt="КИБЕРТЕКА"
-            className={styles.logo}
-          />
+          <img src={logoImg} alt="КИБЕРТЕКА" className={styles.logo} />
 
           <p className={styles.subtitle}>
             КОМПЬЮТЕРНЫЙ КЛУБ ДЛЯ ТЕБЯ И ТВОИХ ДРУЗЕЙ
@@ -28,8 +24,8 @@ export default function HomePage() {
             />
             <p className={styles.descriptionText}>
               Выбираешь клуб для того что бы провести вечер?
-              <br />
-              Ты как раз вовремя, потому что в июле мы обновили видеокарты до 30 серии!
+               Ты как раз вовремя,
+              потому что в июле мы обновили видеокарты до 30 серии!
             </p>
           </div>
 
