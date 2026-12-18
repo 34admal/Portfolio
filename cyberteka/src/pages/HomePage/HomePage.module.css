@@ -57,14 +57,15 @@
   margin-top: clamp(20px, 2.32vw, 44.5px);
 }
 
-
-
 .descriptionText {
   position: relative;
   z-index: 1;
+  margin: 0;
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: clamp(16px, 1.198vw, 23px);
+  line-height: 1.2174; /* 28px при font-size 23px (84px / 3 строки) */
+  letter-spacing: normal;
   color: #ffffff;
 }
 

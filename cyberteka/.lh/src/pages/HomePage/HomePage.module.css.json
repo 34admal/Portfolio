@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 18,
+            "activePatchIndex": 19,
             "patches": [
                 {
                     "date": 1797094190453,
@@ -80,6 +80,10 @@
                 {
                     "date": 1797525375006,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -63,10 +63,10 @@\n   position: relative;\r\n   z-index: 1;\r\n   font-family: 'Inter', sans-serif;\r\n   font-weight: 400;\r\n-  font-size: 23px\r\n-  /* clamp(16px, 1.2vw, 23px); */\r\n+  font-size: \r\n+  clamp(16px, 1.2vw, 23px);\r\n   color: #ffffff;\r\n }\r\n \r\n \r\n"
+                },
+                {
+                    "date": 1797527784829,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -65,9 +65,9 @@\n   font-family: 'Inter', sans-serif;\r\n   font-weight: 400;\r\n   font-size: clamp(16px, 1.198vw, 23px);\r\n   color: #ffffff;\r\n-  font-optical-sizing: none;  text-rendering: geometricPrecision;\r\n+ \r\n }\r\n \r\n \r\n \r\n"
                 }
             ],
             "date": 1797094190453,

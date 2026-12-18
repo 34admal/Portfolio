@@ -3,11 +3,15 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 0,
+            "activePatchIndex": 1,
             "patches": [
                 {
                     "date": 1796659183306,
                     "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1797609647707,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n import React from 'react';\n import ReactDOM from 'react-dom/client';\n import { HashRouter } from 'react-router-dom';\n+\n import './index.css';\n import App from './App';\n \n const root = ReactDOM.createRoot(document.getElementById('root'));\n"
                 }
             ],
             "date": 1796659183306,
