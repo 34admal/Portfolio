@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./HomePage.module.css";
 
@@ -5,6 +6,8 @@ import logoImg from "./images/logo.svg";
 import stickerImg from "./images/sticker.png";
 
 export default function HomePage() {
+  const [isBookingOpen, setIsBookingOpen] = useState(false);
+
   return (
     <main className={styles.page}>
       <section className={styles.leftSide}>
@@ -24,12 +27,16 @@ export default function HomePage() {
             />
             <p className={styles.descriptionText}>
               Выбираешь клуб для того что бы провести вечер?
-               Ты как раз вовремя,
+              Ты как раз вовремя,
               потому что в июле мы обновили видеокарты до 30 серии!
             </p>
           </div>
 
-          <button type="button" className={styles.bookBtn}>
+          <button
+            type="button"
+            className={styles.bookBtn}
+            onClick={() => setIsBookingOpen(true)}
+          >
             Забронировать!
           </button>
         </div>

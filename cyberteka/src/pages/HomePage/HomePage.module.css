@@ -85,24 +85,35 @@
 
 
 .bookBtn {
+  position: relative;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: clamp(240px, 17.24vw, 331px);
-  height: 63px;
-  margin-top: clamp(28px, 2.2vw, 43px);
-  background-color: #ffffff;
+  height: clamp(50px, 3.28vw, 63px);
+  margin-top: clamp(28px, 2.24vw, 43px);
+  border: none;
   border-radius: 10px;
+  background-color: #ffffff;
   font-family: 'Inter', sans-serif;
   font-weight: 600;
-  font-size: clamp(18px, 1.2vw, 23px);
+  font-size: clamp(18px, 1.198vw, 23px);
   color: #e73ab8;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .bookBtn:hover {
-  opacity: 0.9;
+  box-shadow: 0 0 20px rgba(231, 58, 184, 0.65);
+  transform: translateY(-2px);
 }
+
+.bookBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 0 10px rgba(231, 58, 184, 0.45);
+}
+
 
 .cardProf,
 .cardBaum {
