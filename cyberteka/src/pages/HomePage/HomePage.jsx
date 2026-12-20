@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./HomePage.module.css";
 
@@ -6,7 +5,9 @@ import logoImg from "./images/logo.svg";
 import stickerImg from "./images/sticker.png";
 
 export default function HomePage() {
-  const [isBookingOpen, setIsBookingOpen] = useState(false);
+  const handleBookingClick = () => {
+    // TODO: open BookingModal component
+  };
 
   return (
     <main className={styles.page}>
@@ -35,7 +36,7 @@ export default function HomePage() {
           <button
             type="button"
             className={styles.bookBtn}
-            onClick={() => setIsBookingOpen(true)}
+            onClick={handleBookingClick}
           >
             Забронировать!
           </button>
