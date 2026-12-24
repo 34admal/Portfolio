@@ -1,13 +1,13 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import BookingModal from "../../components/BookingModal/BookingModal";
 import styles from "./HomePage.module.css";
 
 import logoImg from "./images/logo.svg";
 import stickerImg from "./images/sticker.png";
 
 export default function HomePage() {
-  const handleBookingClick = () => {
-    // TODO: open BookingModal component
-  };
+  const [isBookingOpen, setIsBookingOpen] = useState(false);
 
   return (
     <main className={styles.page}>
@@ -36,7 +36,7 @@ export default function HomePage() {
           <button
             type="button"
             className={styles.bookBtn}
-            onClick={handleBookingClick}
+            onClick={() => setIsBookingOpen(true)}
           >
             Забронировать!
           </button>
@@ -64,6 +64,12 @@ export default function HomePage() {
           Подробнее →
         </Link>
       </article>
+
+      <BookingModal
+        isOpen={isBookingOpen}
+        onClose={() => setIsBookingOpen(false)}
+      />
     </main>
   );
 }
+
