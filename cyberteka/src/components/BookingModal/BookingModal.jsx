@@ -27,7 +27,9 @@ export default function BookingModal({ isOpen, onClose }) {
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
-      />
+      >
+        <div className={styles.innerFrame} />
+      </div>
     </div>
   );
 }
