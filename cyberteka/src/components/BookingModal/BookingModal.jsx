@@ -27,8 +27,13 @@ export default function BookingModal({ isOpen, onClose }) {
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
+        aria-labelledby="booking-modal-title"
       >
-        <div className={styles.innerFrame} />
+        <div className={styles.innerFrame}>
+          <h2 id="booking-modal-title" className={styles.title}>
+            Забронируй место!
+          </h2>
+        </div>
       </div>
     </div>
   );
