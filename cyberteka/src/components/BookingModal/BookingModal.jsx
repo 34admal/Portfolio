@@ -20,6 +20,10 @@ export default function BookingModal({ isOpen, onClose }) {
 
   if (!isOpen) return null;
 
+  const handleSubmit = (e) => {
+    e.preventDefault();
+  };
+
   return (
     <div className={styles.overlay} onClick={onClose}>
       <div
@@ -33,6 +37,8 @@ export default function BookingModal({ isOpen, onClose }) {
           <h2 id="booking-modal-title" className={styles.title}>
             Забронируй место!
           </h2>
+
+          <form className={styles.form} onSubmit={handleSubmit} />
         </div>
       </div>
     </div>
