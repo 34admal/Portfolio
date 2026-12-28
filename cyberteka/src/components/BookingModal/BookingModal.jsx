@@ -1,7 +1,9 @@
 import { useEffect } from "react";
 import styles from "./BookingModal.module.css";
 import arrowTopImg from "./images/arrowTop.svg";
-import gearImg from "./images/gear.webp";
+import arrowBottomImg from "./images/arrowBottom.svg";
+import vestImg from "./images/vest.webp";
+import helmetImg from "./images/helmet.webp";
 
 export default function BookingModal({ isOpen, onClose }) {
   useEffect(() => {
@@ -28,7 +30,7 @@ export default function BookingModal({ isOpen, onClose }) {
 
   return (
     <div className={styles.overlay} onClick={onClose}>
-     <div
+      <div
         className={styles.modal}
         onClick={(e) => e.stopPropagation()}
         role="dialog"
@@ -43,9 +45,23 @@ export default function BookingModal({ isOpen, onClose }) {
         />
 
         <img
-          src={gearImg}
+          src={vestImg}
           alt=""
-          className={styles.gear}
+          className={styles.vest}
+          aria-hidden="true"
+        />
+
+        <img
+          src={helmetImg}
+          alt=""
+          className={styles.helmet}
+          aria-hidden="true"
+        />
+
+        <img
+          src={arrowBottomImg}
+          alt=""
+          className={styles.arrowBottom}
           aria-hidden="true"
         />
 
@@ -57,7 +73,7 @@ export default function BookingModal({ isOpen, onClose }) {
           <form className={styles.form} onSubmit={handleSubmit} />
         </div>
       </div>
-      </div>
-    
+    </div>
   );
 }
+
