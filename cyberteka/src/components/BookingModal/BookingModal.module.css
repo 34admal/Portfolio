@@ -39,3 +39,24 @@
   line-height: 1.2; /* 36px при font-size 30px */
   color: #ffffff;
 }
+
+.arrowTop {
+  position: absolute;
+  top: clamp(30px, 3.49vw, 67px);
+  left: clamp(170px, 19.74vw, 379px);
+  width: clamp(120px, 13.281vw, 255px);
+  height: auto;
+  pointer-events: none;
+}
+
+.gear {
+  position: absolute;
+  top: clamp(80px, 8.854vw, 170px);
+  left: clamp(230px, 26.667vw, 512px);
+  width: clamp(140px, 16.053vw, 308.22px);
+  height: auto;
+  pointer-events: none;
+}
+
+
+
