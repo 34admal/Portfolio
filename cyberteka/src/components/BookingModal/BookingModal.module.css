@@ -79,5 +79,37 @@
   pointer-events: none;
 }
 
+.form {
+  margin-top: clamp(18px, 1.771vw, 34px);
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+}
+
+.nameInput {
+  width: clamp(110px, 10.938vw, 210px);
+  height: clamp(38px, 2.604vw, 50px);
+  padding-left: clamp(12px, 1.146vw, 22px);
+  padding-right: clamp(10px, 0.833vw, 16px);
+  box-sizing: border-box;
+  border: none;
+  border-radius: 10px;
+  background-color: #030303;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: clamp(16px, 1.25vw, 24px);
+  line-height: 1.208;
+  color: #ffffff;
+  outline: none;
+}
+
+.nameInput::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+
+
 
 

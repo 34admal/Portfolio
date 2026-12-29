@@ -70,7 +70,16 @@ export default function BookingModal({ isOpen, onClose }) {
             Забронируй место!
           </h2>
 
-          <form className={styles.form} onSubmit={handleSubmit} />
+          <form className={styles.form} onSubmit={handleSubmit}>
+            <div className={styles.topRow}>
+              <input
+                type="text"
+                name="name"
+                placeholder="Имя"
+                className={styles.nameInput}
+              />
+            </div>
+          </form>
         </div>
       </div>
     </div>
