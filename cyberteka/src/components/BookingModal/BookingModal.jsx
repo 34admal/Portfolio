@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState, useRef } from "react";
 import styles from "./BookingModal.module.css";
 import arrowTopImg from "./images/arrowTop.svg";
 import arrowBottomImg from "./images/arrowBottom.svg";
@@ -6,6 +6,9 @@ import vestImg from "./images/vest.webp";
 import helmetImg from "./images/helmet.webp";
 
 export default function BookingModal({ isOpen, onClose }) {
+  const [dateValue, setDateValue] = useState("");
+  const dateInputRef = useRef(null);
+
   useEffect(() => {
     if (!isOpen) return;
 
@@ -78,6 +81,25 @@ export default function BookingModal({ isOpen, onClose }) {
                 placeholder="Имя"
                 className={styles.nameInput}
               />
+
+              <div
+                className={styles.dateWrapper}
+                onClick={() => dateInputRef.current?.showPicker?.()}
+              >
+                {!dateValue && (
+                  <span className={styles.datePlaceholder}>Дата</span>
+                )}
+                <input
+                  ref={dateInputRef}
+                  type="date"
+                  name="date"
+                  value={dateValue}
+                  onChange={(e) => setDateValue(e.target.value)}
+                  className={`${styles.dateInput} ${
+                    !dateValue ? styles.dateInputEmpty : ""
+                  }`}
+                />
+              </div>
             </div>
           </form>
         </div>
@@ -85,4 +107,3 @@ export default function BookingModal({ isOpen, onClose }) {
     </div>
   );
 }
-
