@@ -7,7 +7,9 @@ import helmetImg from "./images/helmet.webp";
 
 export default function BookingModal({ isOpen, onClose }) {
   const [dateValue, setDateValue] = useState("");
+  const [timeValue, setTimeValue] = useState("");
   const dateInputRef = useRef(null);
+  const timeInputRef = useRef(null);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -100,7 +102,39 @@ export default function BookingModal({ isOpen, onClose }) {
                   }`}
                 />
               </div>
+
+              <div
+                className={styles.timeWrapper}
+                onClick={() => timeInputRef.current?.showPicker?.()}
+              >
+                {!timeValue && (
+                  <span className={styles.timePlaceholder}>Время</span>
+                )}
+                <input
+                  ref={timeInputRef}
+                  type="time"
+                  name="time"
+                  value={timeValue}
+                  onChange={(e) => setTimeValue(e.target.value)}
+                  className={`${styles.timeInput} ${
+                    !timeValue ? styles.timeInputEmpty : ""
+                  }`}
+                />
+              </div>
+              
             </div>
+                        <div className={styles.guestsField}>
+              <span className={styles.guestsLabel}>Количество гостей</span>
+              <input
+                type="number"
+                name="guests"
+                min="1"
+                max="50"
+                placeholder="2"
+                className={styles.guestsInput}
+              />
+            </div>
+
           </form>
         </div>
       </div>
