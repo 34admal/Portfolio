@@ -49,12 +49,7 @@ export default function BookingModal({ isOpen, onClose }) {
           aria-hidden="true"
         />
 
-        <img
-          src={vestImg}
-          alt=""
-          className={styles.vest}
-          aria-hidden="true"
-        />
+        <img src={vestImg} alt="" className={styles.vest} aria-hidden="true" />
 
         <img
           src={helmetImg}
@@ -121,9 +116,8 @@ export default function BookingModal({ isOpen, onClose }) {
                   }`}
                 />
               </div>
-              
             </div>
-                        <div className={styles.guestsField}>
+            <div className={styles.guestsField}>
               <span className={styles.guestsLabel}>Количество гостей</span>
               <input
                 type="number"
@@ -134,7 +128,7 @@ export default function BookingModal({ isOpen, onClose }) {
                 className={styles.guestsInput}
               />
             </div>
-                        <input
+            <input
               type="tel"
               name="phone"
               placeholder="Номер телефона"
@@ -147,7 +141,9 @@ export default function BookingModal({ isOpen, onClose }) {
               className={styles.wishesInput}
             />
 
-
+            <button type="submit" className={styles.submitBtn}>
+              Забронировать!
+            </button>
           </form>
         </div>
       </div>
