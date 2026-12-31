@@ -134,6 +134,19 @@ export default function BookingModal({ isOpen, onClose }) {
                 className={styles.guestsInput}
               />
             </div>
+                        <input
+              type="tel"
+              name="phone"
+              placeholder="Номер телефона"
+              className={styles.phoneInput}
+            />
+
+            <textarea
+              name="wishes"
+              placeholder="Ваши пожелания"
+              className={styles.wishesInput}
+            />
+
 
           </form>
         </div>
