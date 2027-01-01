@@ -115,6 +115,9 @@
 }
 
 
+/* В .page вверху файла замени grid-template-columns на: */
+/* grid-template-columns: 1fr clamp(280px, 27.08vw, 520px); */
+
 .cardProf,
 .cardBaum {
   grid-column: 2 / 3;
@@ -122,7 +125,7 @@
   flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
-  padding: 50px 60px 60px;
+  padding: clamp(24px, 2.6vw, 50px) clamp(24px, 3.125vw, 60px) clamp(28px, 3.125vw, 60px);
   background-size: cover;
   background-position: center;
 }
@@ -140,6 +143,7 @@
 .cardTitle {
   display: flex;
   flex-direction: column;
+  margin: 0;
   font-family: 'Inter', sans-serif;
   font-weight: 600;
   line-height: 1.1;
@@ -147,24 +151,24 @@
 }
 
 .cardTitle span:first-child {
-  font-size: 60px;
+  font-size: clamp(28px, 3.125vw, 60px);
 }
 
 .cardTitle span:last-child {
-  font-size: 30px;
+  font-size: clamp(16px, 1.56vw, 30px);
 }
 
 .moreBtn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 218px;
-  height: 63px;
+  width: clamp(150px, 11.35vw, 218px);
+  height: clamp(44px, 3.28vw, 63px);
   border: 2px solid #ffffff;
   border-radius: 10px;
   font-family: 'Inter', sans-serif;
   font-weight: 600;
-  font-size: 23px;
+  font-size: clamp(16px, 1.198vw, 23px);
   color: #ffffff;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -174,3 +178,86 @@
   color: #0a0a0a;
 }
 
+/* Планшет (альбомная ориентация 769px – 1280px) */
+@media (max-width: 1280px) and (min-width: 769px) {
+  .leftSide {
+    justify-content: center;
+    padding: 40px clamp(32px, 5vw, 64px);
+  }
+
+  .logo,
+  .subtitle {
+    margin-left: 0;
+  }
+
+  .logo {
+    width: clamp(260px, 34vw, 420px);
+  }
+
+  .subtitle {
+    font-size: clamp(13px, 1.35vw, 16px);
+  }
+
+  .descriptionWrapper {
+    width: 100%;
+    max-width: 440px;
+    margin-top: 28px;
+  }
+
+  .descriptionText {
+    font-size: clamp(15px, 1.55vw, 18px);
+  }
+
+  .sticker {
+    width: 85px;
+    left: 24px;
+    top: -16px;
+  }
+
+  .bookBtn {
+    width: clamp(220px, 24vw, 280px);
+    height: 52px;
+    margin-top: 32px;
+    font-size: 18px;
+  }
+}
+
+
+/* Перестройка в 1 колонку только на узких планшетах и мобильных */
+@media (max-width: 768px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .leftSide {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    padding: 48px 24px;
+  }
+
+  .logo,
+  .subtitle {
+    margin-left: 0;
+  }
+
+  .descriptionWrapper {
+    width: 100%;
+    max-width: 582px;
+  }
+
+  .cardProf,
+  .cardBaum {
+    grid-column: 1 / -1;
+    min-height: 420px;
+    padding: 36px 24px 40px;
+  }
+
+  .cardProf {
+    grid-row: 2;
+  }
+
+  .cardBaum {
+    grid-row: 3;
+  }
+}
