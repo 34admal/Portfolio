@@ -64,7 +64,7 @@
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: clamp(16px, 1.198vw, 23px);
-  line-height: 1.2174; /* 28px при font-size 23px (84px / 3 строки) */
+  line-height: 1.2174;
   letter-spacing: normal;
   color: #ffffff;
 }
@@ -115,8 +115,7 @@
 }
 
 
-/* В .page вверху файла замени grid-template-columns на: */
-/* grid-template-columns: 1fr clamp(280px, 27.08vw, 520px); */
+
 
 .cardProf,
 .cardBaum {
@@ -178,7 +177,7 @@
   color: #0a0a0a;
 }
 
-/* Планшет (альбомная ориентация 769px – 1280px) */
+
 @media (max-width: 1280px) and (min-width: 769px) {
   .leftSide {
     justify-content: center;
@@ -223,17 +222,24 @@
 }
 
 
-/* Перестройка в 1 колонку только на узких планшетах и мобильных */
-@media (max-width: 768px) {
+@media (max-width: 768px) and (min-width: 601px) {
   .page {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
   }
 
   .leftSide {
     grid-column: 1 / -1;
     grid-row: 1;
-    padding: 48px 24px;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 36px 32px;
+    text-align: center;
+  }
+
+  .content {
+    align-items: center;
   }
 
   .logo,
@@ -241,23 +247,65 @@
     margin-left: 0;
   }
 
+  .logo {
+    width: 320px;
+  }
+
+  .subtitle {
+    margin-top: 12px;
+    font-size: 15px;
+  }
+
   .descriptionWrapper {
     width: 100%;
-    max-width: 582px;
+    max-width: 520px;
+    margin-top: 22px;
+  }
+
+  .descriptionText {
+    font-size: 17px;
+  }
+
+  .sticker {
+    width: 80px;
+    left: 16px;
+    top: -15px;
+  }
+
+  .bookBtn {
+    width: 240px;
+    height: 48px;
+    margin-top: 24px;
+    font-size: 18px;
   }
 
   .cardProf,
   .cardBaum {
-    grid-column: 1 / -1;
     min-height: 420px;
-    padding: 36px 24px 40px;
+    padding: 32px 28px 36px;
   }
 
   .cardProf {
+    grid-column: 1 / 2;
     grid-row: 2;
   }
 
   .cardBaum {
-    grid-row: 3;
+    grid-column: 2 / 3;
+    grid-row: 2;
+  }
+
+  .cardTitle span:first-child {
+    font-size: 34px;
+  }
+
+  .cardTitle span:last-child {
+    font-size: 19px;
+  }
+
+  .moreBtn {
+    width: 176px;
+    height: 48px;
+    font-size: 17px;
   }
 }
